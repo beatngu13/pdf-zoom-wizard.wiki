@@ -6,6 +6,36 @@ Make sure you have [Java](https://java.com/en/download/) (version 8) installed o
 
 If you are having any trouble, feel free to open an [issue](https://github.com/beatngu13/pdf-zoom-wizard/issues/).
 
+## The GUI
+
+<img src="https://i.imgur.com/rM6HjYi.png" alt="PDF Zoom Wizard GUI" width="600"/>
+
+### Mode
+
+In "Single file" mode, only the bookmarks of a single file are going to be modified, whereas "Multiple files" mode expects a directory. Here, all bookmarks of all PDF files within this directory (enclosing subdirectories included) will be modified.
+
+### File
+
+The file/directory that will be modified.
+
+### Filename infix
+
+If the "Copy" check box is selected, PDF files won't be overwritten but copied. In this case, you have to supply an "infix" that is placed between the filename ("prefix") and its type ("suffix"). Suppose you have a PDF file `my-document.pdf` and choose "-modified" as the infix, then the filename will be `my-document-modified.pdf` after the bookmarks have been modified.
+
+### Zoom level
+
+The zoom level that will be applied to each bookmark. The PDF Zoom Wizard currently supports:
+
+* "Fit page"
+* "Actual size"
+* "Fit width"
+* "Fit visible"
+* "Inherit zoom"
+
+### Info
+
+Displays general information and basic warning/error messages. For a more detailed report, go to `${HOME}/.pdfzoomwizard/log`.
+
 ## Troubleshooting
 
 ### OpenJDK and OpenJFX

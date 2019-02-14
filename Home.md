@@ -34,7 +34,7 @@ The zoom level that will be applied to each bookmark. The PDF Zoom Wizard curren
 
 ### Info
 
-Displays general information and basic warning/error messages. For a more detailed report, go to `${HOME}/.pdfzoomwizard/log`.
+Displays general information and basic warning/error messages. For a more detailed report, go to `${HOME}/.pdfzoomwizard/log.txt`.
 
 ## Troubleshooting
 

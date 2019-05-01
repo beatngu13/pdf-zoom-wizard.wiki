@@ -26,11 +26,11 @@ If the "Copy" check box is selected, PDF files won't be overwritten but copied. 
 
 The zoom level that will be applied to each bookmark. The PDF Zoom Wizard currently supports:
 
-* "Fit page"
-* "Actual size"
-* "Fit width"
-* "Fit visible"
-* "Inherit zoom"
+* Fit page
+* Actual size
+* Fit width
+* Fit visible
+* Inherit zoom
 
 ### Info
 

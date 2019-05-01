@@ -12,7 +12,9 @@ If you are having any trouble, feel free to open an [issue](https://github.com/b
 
 ### Mode
 
-In "Single file" mode, only the bookmarks of a single file are going to be modified, whereas "Multiple files" mode expects a directory. Here, all bookmarks of all PDF files within this directory (enclosing subdirectories included) will be modified.
+In "Single file" mode, only the bookmarks of a single file are going to be modified, which can be selected via the "Browse" button.
+
+In "Multiple files" mode, you would select a directory. Within this directory (enclosing subdirectories included), all bookmarks of all PDF files will be modified.
 
 ### File
 

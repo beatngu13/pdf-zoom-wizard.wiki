@@ -34,7 +34,11 @@ The zoom level that will be applied to each bookmark. The PDF Zoom Wizard curren
 
 ### Info
 
-Displays general information and basic warning/error messages. For a more detailed report, go to `${HOME}/.pdfzoomwizard/log.txt`. On Linux and Mac, this is `/Users/${YOUR_USERNAME}/.pdfzoomwizard/log.txt`, whereas on Windows it is `C:\Users\%YOUR_USERNAME%\.pdfzoomwizard\log.txt`.
+Displays general information and basic warning/error messages. For a more detailed report, go to `${HOME}/.pdfzoomwizard/log.txt`. Suppose your username is "alice", then this path would be:
+
+* Linux: `/home/alice/.pdfzoomwizard/log.txt`
+* Mac: `/Users/alice/.pdfzoomwizard/log.txt`
+* Windows: `C:\Users\alice\.pdfzoomwizard\log.txt`
 
 ## Troubleshooting
 

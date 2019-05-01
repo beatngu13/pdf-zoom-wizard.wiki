@@ -16,7 +16,7 @@ In "Single file" mode, only the bookmarks of a single file are going to be modif
 
 In "Multiple files" mode, you would select a directory. Within this directory (enclosing subdirectories included), all bookmarks of all PDF files will be modified.
 
-### File
+### File/directory
 
 The file/directory that will be modified.
 

@@ -22,7 +22,7 @@ The file/directory that will be modified.
 
 ### Filename infix
 
-If the "Copy" check box is selected, PDF files won't be overwritten but copied. In this case, you have to supply an "infix" that is placed between the filename ("prefix") and its type ("suffix"). Suppose you have a PDF file `my-document.pdf` and choose "-modified" as the infix, then the filename will be `my-document-modified.pdf` after the bookmarks have been modified.
+If the "Copy" check box is selected, PDF files won't be overwritten but copied. In this case, you have to supply an "infix" that is placed between the filename ("prefix") and the file extension ("suffix"). Suppose you have a PDF file `my-document.pdf`, then `my-document` denotes the prefix and `.pdf` is the suffix. If you choose "-modified" as infix, the filename will be `my-document-modified.pdf` after the bookmarks have been modified.
 
 ### Zoom level
 

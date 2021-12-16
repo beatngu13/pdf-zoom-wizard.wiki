@@ -21,17 +21,19 @@ In case you are having any trouble, feel free to open an [issue](https://github.
 
 ### Mode
 
-In "Single file" mode, only the bookmarks of a single file are going to be modified, which can be selected via the "Browse" button.
+In "Single file" mode, only the bookmarks of a single PDF file will be modified.
 
-In "Multiple files" mode, you would select a directory. Within this directory (enclosing subdirectories included), all bookmarks of all PDF files will be modified.
+In "Multiple files" mode, you would select a directory. Within this directory (and recursively all subdirectories), all bookmarks of all PDF files will be modified.
 
 ### File/directory
 
-The file/directory that will be modified.
+the file/directory to be modified, which can be selected via the "Browse" button.
 
 ### Filename infix
 
-If the "Copy" check box is selected, PDF files won't be overwritten but copied. In this case, you have to supply an "infix" that is placed between the filename ("prefix") and the file extension ("suffix"). Suppose you have a PDF file `my-document.pdf`, then `my-document` denotes the prefix and `.pdf` is the suffix. If you choose "-modified" as infix, the filename will be `my-document-modified.pdf` after the bookmarks have been modified.
+If the "Copy" check box is selected, PDF files won't be overwritten but copied. In this case, you have to provide an "infix" that is placed between the filename ("prefix") and the filename extension ("suffix").
+
+Suppose you have a PDF file `my-document.pdf`, then `my-document` denotes the prefix and `.pdf` is the suffix. If you choose "-modified" as the infix, the filename will be `my-document-modified.pdf` after the bookmarks have been modified.
 
 ### Zoom level
 
@@ -45,7 +47,9 @@ The zoom level that will be applied to each bookmark. The PDF Zoom Wizard curren
 
 ### Info
 
-Displays general information and basic warning/error messages. For a more detailed report, go to `${HOME}/.pdfzoomwizard/log.txt`. Suppose your username is "alice", then this path would be:
+Displays general information and basic warning/error messages.
+
+For a more detailed report, go to `${HOME}/.pdfzoomwizard/log.txt`. Suppose your username is "alice", then this path would be:
 
 | OS      | Path                                    |
 |---------|-----------------------------------------|

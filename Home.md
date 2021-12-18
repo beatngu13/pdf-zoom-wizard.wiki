@@ -27,7 +27,7 @@ In "Multiple files" mode, you would select a directory. Within this directory (a
 
 ### File/directory
 
-the file/directory to be modified, which can be selected via the "Browse" button.
+The file/directory to be modified, which can be selected via the "Browse" button.
 
 ### Filename infix
 

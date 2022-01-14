@@ -11,7 +11,7 @@ Each release provides four downloadable assets:
 
 For Linux, Mac, and Windows, you can simply (unzip and) use the corresponding native executable. (Mac users may have to [control-click](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac) the unzipped executable first.)
 
-If – for any reason – you want to use the provided (fat) JAR instead, you must use Java 11+.
+If – for any reason – you want to use the provided (fat) JAR instead, you must use Java 17+.
 
 In case you are having any trouble, feel free to open an [issue](https://github.com/beatngu13/pdf-zoom-wizard/issues/).
 

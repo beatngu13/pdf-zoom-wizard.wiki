@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-Each release consists of four downloadable assets:
+Go to the [Releases page](https://github.com/beatngu13/pdf-zoom-wizard/releases) and download the newest release for your operating system (OS). Each release consists of four downloadable assets:
 
 * `pdfzoomwizard-linux-${VERSION}.tar.gz`
 * `pdfzoomwizard-macos-${VERSION}.tar.gz`
@@ -13,7 +13,7 @@ For Linux, Mac, and Windows, you can simply (unzip and) use the corresponding na
 
 ### Using the Fat JAR
 
-If – for any reason – you want to use the provided (fat) JAR instead of a native executable, you must use Java 17 (e.g. by [Adoptium](https://adoptium.net/de/temurin/releases/?version=17)) and download JavaFX 17 (by [Gluon](https://gluonhq.com/products/javafx/)) for your operating system. Afterwards, you can launch the JAR with the following command:
+If – for any reason – you want to use the provided (fat) JAR instead of a native executable, you must use Java 17 (e.g. by [Adoptium](https://adoptium.net/de/temurin/releases/?version=17)) and download JavaFX 17 (by [Gluon](https://gluonhq.com/products/javafx/)) for your OS. Afterwards, you can launch the JAR with the following command:
 
 ```text
 <PATH TO JAVA 17>\bin\java --module-path <PATH TO JAVAFX 17>/lib \

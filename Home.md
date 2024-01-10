@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-Go to the [Releases page](https://github.com/beatngu13/pdf-zoom-wizard/releases) and download the newest release for your operating system (OS). Each release consists of four downloadable assets:
+First, download the [latest release](https://github.com/beatngu13/pdf-zoom-wizard/releases/latest) for your operating system (OS). Each release consists of four downloadable assets:
 
 * `pdfzoomwizard-linux-${VERSION}.tar.gz`
 * `pdfzoomwizard-macos-${VERSION}.tar.gz`
